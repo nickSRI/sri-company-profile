@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Signalling and Rail Interfaces Ltd | LinkedIn-style Profile</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      margin: 0;
+      background: #f3f2ef;
+      color: #1f1f1f;
+    }
+    .page {
+      max-width: 960px;
+      margin: 0 auto;
+      background: #ffffff;
+      box-shadow: 0 0 0 1px rgba(0,0,0,0.08);
+    }
+    .banner {
+      position: relative;
+      height: 220px;
+      background: #d0d7de center/cover no-repeat;
+      /* Replace with your banner image */
+      background-image: url("banner-lul-dlr.jpg");
+    }
+    .company-header {
+      display: flex;
+      padding: 16px 24px 12px;
+      border-bottom: 1px solid #e0dfdc;
+    }
+    .company-logo {
+      width: 72px;
+      height: 72px;
+      border-radius: 16px;
+      background: #0a66c2;
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 24px;
+      margin-top: -36px;
+      box-shadow: 0 0 0 4px #ffffff;
+    }
+    .company-main {
+      margin-left: 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .company-main h1 {
+      font-size: 24px;
+      margin: 0 0 4px;
+    }
+    .company-main .subtitle {
+      font-size: 14px;
+      color: #666666;
+      margin-bottom: 4px;
+    }
+    .company-main .meta {
+      font-size: 13px;
+      color: #666666;
+    }
+    .content {
+      padding: 16px 24px 24px;
+      font-size: 14px;
+      line-height: 1.5;
+    }
+    h2 {
+      font-size: 18px;
+      margin-top: 16px;
+      margin-bottom: 8px;
+    }
+    h3 {
+      font-size: 15px;
+      margin-top: 12px;
+      margin-bottom: 4px;
+    }
+    .pill {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: #eef3f8;
+      color: #0a66c2;
+      font-size: 12px;
+      margin-right: 6px;
+      margin-bottom: 4px;
+    }
+    .section {
+      margin-top: 16px;
+      border-top: 1px solid #e0dfdc;
+      padding-top: 16px;
+    }
+    .key-value {
+      display: grid;
+      grid-template-columns: 160px 1fr;
+      gap: 4px 12px;
+      font-size: 13px;
+    }
+    .key {
+      font-weight: 600;
+      color: #555555;
+    }
+    .value {
+      color: #222222;
+    }
+    .showcase-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+      margin-top: 8px;
+    }
+    .card {
+      border: 1px solid #e0dfdc;
+      border-radius: 8px;
+      overflow: hidden;
+      background: #ffffff;
+    }
+    .card img {
+      width: 100%;
+      height: 140px;
+      object-fit: cover;
+      display: block;
+    }
+    .card-body {
+      padding: 8px 10px 10px;
+    }
+    .card-title {
+      font-weight: 600;
+      font-size: 13px;
+      margin-bottom: 4px;
+    }
+    .card-text {
+      font-size: 12px;
+      color: #555555;
+    }
+    .consultant {
+      margin-top: 8px;
+      padding: 8px 0;
+      border-top: 1px solid #e0dfdc;
+    }
+    .consultant:first-of-type {
+      border-top: none;
+    }
+    .consultant-name {
+      font-weight: 600;
+      font-size: 14px;
+    }
+    .consultant-role {
+      font-size: 13px;
+      color: #555555;
+      margin-bottom: 4px;
+    }
+    a {
+      color: #0a66c2;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <!-- Banner -->
+    <div class="banner"></div>
+
+    <!-- Company header -->
+    <div class="company-header">
+      <div class="company-logo">SRI</div>
+      <div class="company-main">
+        <h1>Signalling and Rail Interfaces Ltd</h1>
+        <div class="subtitle">Railway Engineering • London, United Kingdom</div>
+        <div class="meta">
+          <span class="pill">PLC</span>
+          <span class="pill">Railway Engineering</span>
+          <span class="pill">Consultant staff as required</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main content -->
+    <div class="content">
+      <!-- About -->
+      <section class="section">
+        <h2>About</h2>
+        <p>
+          Signalling and Rail Interfaces Ltd (SRI) is a specialist consultancy delivering expert engineering supervision
+          and systems integration across major rail, metro and light-rail projects worldwide.
+        </p>
+        <p>
+          We support clients from concept design through construction, testing, commissioning and operational readiness—
+          ensuring safe, reliable and fully coordinated railway systems.
+        </p>
+      </section>
+
+      <!-- Website & details -->
+      <section class="section">
+        <h2>Company details</h2>
+        <p><strong>Website:</strong> <a href="http://www.proyapi.com" target="_blank">http://www.proyapi.com</a></p>
+        <div class="key-value">
+          <div class="key">Type</div>
+          <div class="value">PLC</div>
+
+          <div class="key">Registered office</div>
+          <div class="value">London</div>
+
+          <div class="key">Company size</div>
+          <div class="value">Consultant staff as required</div>
+
+          <div class="key">Industry</div>
+          <div class="value">Railway Engineering</div>
+
+          <div class="key">Specialties</div>
+          <div class="value">
+            Engineering Supervision, Rail Systems Integration, Signalling, Traffic Control, Track &amp; OCS Interfaces,
+            Communications, Stakeholder Management
+          </div>
+        </div>
+      </section>
+
+      <!-- Expertise -->
+      <section class="section">
+        <h2>Our expertise</h2>
+        <ul>
+          <li>Engineering supervision for design, construction and commissioning</li>
+          <li>Signalling and train control systems</li>
+          <li>Systems interfaces with track, overhead catenary and communications</li>
+          <li>Stakeholder and interface management</li>
+          <li>International project delivery across multiple countries and rail environments</li>
+        </ul>
+      </section>
+
+      <!-- Industry showcase -->
+      <section class="section">
+        <h2>Industry showcase</h2>
+        <div class="showcase-grid">
+          <!-- Urban rail yard -->
+          <div class="card">
+            <!-- Replace src with your yard image file -->
+            <img src="yard-urban-rail.jpg" alt="Urban rail yard with multiple tracks and lineside equipment" />
+            <div class="card-body">
+              <div class="card-title">Urban rail yard &amp; systems cabinets</div>
+              <div class="card-text">
+                Complex rail yard with multiple tracks, lineside equipment cabinets and a city skyline, representing
+                systems integration, signalling infrastructure and urban rail operations.
+              </div>
+            </div>
+          </div>
+
+          <!-- London Underground & DLR (banner image reused conceptually) -->
+          <div class="card">
+            <!-- Optionally reuse the same banner image file -->
+            <img src="banner-lul-dlr.jpg" alt="London Underground and DLR interchange" />
+            <div class="card-body">
+              <div class="card-title">London Underground &amp; DLR – metro systems integration</div>
+              <div class="card-text">
+                Multi-system urban rail environment and interchange, reflecting metro and light-rail integration.
+              </div>
+            </div>
+          </div>
+
+          <!-- Mechanical signal box -->
+          <div class="card">
+            <!-- Replace src with your signal box image file -->
+            <img src="signal-box.jpg" alt="Mechanical signal box with lever frame" />
+            <div class="card-body">
+              <div class="card-title">Mechanical signal box – heritage signalling</div>
+              <div class="card-text">
+                Traditional lever frame and signal box interior, reflecting understanding of legacy signalling and
+                operational practice.
+              </div>
+            </div>
+          </div>
+
+          <!-- Modern tramway -->
+          <div class="card">
+            <!-- Replace src with your tram image file -->
+            <img src="modern-tram.jpg" alt="Modern tram in city centre" />
+            <div class="card-body">
+              <div class="card-title">Modern tramway – light rail &amp; urban mobility</div>
+              <div class="card-text">
+                Modern tram arriving at a city stop, representing contemporary light-rail and street-running systems.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Consultants -->
+      <section class="section">
+        <h2>Currently retained consultants</h2>
+
+        <div class="consultant">
+          <div class="consultant-name">Nicholas Penberthy</div>
+          <div class="consultant-role">Senior Rail Systems Consultant</div>
+          <div>Years of rail experience: 34</div>
+          <div>Countries: UK, Ireland, Hong Kong, Macao, Azerbaijan, Kazakhstan</div>
+          <div>LinkedIn: <em>Profile link as provided</em></div>
+        </div>
+
+        <div class="consultant">
+          <div class="consultant-name">SCY</div>
+          <div class="consultant-role">Consultant</div>
+          <div>Details to be confirmed.</div>
+        </div>
+
+        <div class="consultant">
+          <div class="consultant-name">Pawel</div>
+          <div class="consultant-role">Consultant</div>
+          <div>Details to be confirmed.</div>
+        </div>
+
+        <div class="consultant">
+          <div class="consultant-name">Martyn</div>
+          <div class="consultant-role">Consultant</div>
+          <div>Details to be confirmed.</div>
+        </div>
+      </section>
+    </div>
+  </div>
+</body>
+</html>
